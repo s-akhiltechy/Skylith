@@ -236,3 +236,96 @@ body{
     margin-top:10px;
     margin-bottom:5px;
 }
+
+
+.about{
+    display:flex;
+    align-content:center;
+    justify-content:space-around;
+
+    padding-top:180px;
+    padding-bottom:180px;
+}
+
+.about-pic{
+    width:30%;
+
+    border-radius:100%;
+}
+
+.about-container{
+    flex-direction:column;
+    align-content:center;
+}
+
+.about-container h2{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size:25px;
+}
+
+.about-container p{
+    font-family: "Quicksand", sans-serif;
+    word-spacing:1.5px;
+    margin:0;
+
+    font-size:18px;
+}
+
+.about-container button{
+    margin-top:25px;
+
+    padding:12px 30px;
+    font-size:15px;
+
+    border-radius:30px;
+
+    border:0px;
+
+    background-color:black;
+    color:white;
+
+    font-family: "Plus Jakarta Sans", sans-serif;
+    letter-spacing:1px;
+
+    transition:0.3s ease;
+
+    cursor:pointer;
+}
+
+.about-container button:hover{
+    background-color:rgb(70, 70, 70);
+    transform:scale(1.03);
+}
+
+.contact-container{
+    background-color:rgb(200, 200, 200);
+    margin:40px 100px;
+    padding:20px 0px;
+
+    border-radius:20px;
+
+    transition: 0.3s ease;
+}
+
+.contact-container:hover{
+    transform:scale(1.01);
+    box-shadow: 0px 0px 8px 2px rgb(180, 180, 180);
+}
+
+.ref{
+    display:flex;
+    align-content:center;
+    justify-content:space-around;
+
+    padding:0px 100px;
+}
+
+.ref img{
+    width:6%;
+}
+
+.ref h3{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight:400;
+
+}
