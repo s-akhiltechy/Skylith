@@ -1,3 +1,7 @@
+*{
+    scroll-behavior: smooth;
+}
+
 body{
     margin:0px;
     padding:0px;
@@ -249,8 +253,14 @@ body{
 
 .about-pic{
     width:30%;
-
     border-radius:100%;
+
+    transition:0.3s ease;
+}
+
+.about-pic:hover{
+    transform:scale(1.02);
+    box-shadow: 0px 0px 10px 2px rgb(150, 150, 150);
 }
 
 .about-container{
@@ -328,4 +338,67 @@ body{
     font-family: "Plus Jakarta Sans", sans-serif;
     font-weight:400;
 
+}
+
+.coll-div{
+    cursor:pointer;
+    text-decoration:none;
+    color:black;
+}
+
+.collection-gallery-section h2{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    padding-top:50px;
+    font-weight:300;
+    word-spacing:1px;
+    margin-bottom:0px;
+    font-style:italic;
+
+    display:flex;
+    align-content:center;
+    justify-content:center;
+}
+
+.collection-gallery-section p{
+    font-family: "Quicksand", sans-serif;
+    font-weight:200;
+    word-spacing:1px;
+    margin-top:2px;
+    margin-bottom:80px;
+
+    display:flex;
+    align-content:center;
+    justify-content:center;
+}
+
+
+.gallery-grid-sub{
+    display:flex;
+    align-content:center;
+    justify-content:center;
+
+    padding-bottom:150px;
+}
+
+.gallery-container-sub img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+
+    border-radius:10px;
+}
+
+
+.gallery-container-sub{
+    display:grid;
+    align-content:center;
+    justify-content:space-around;
+
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    width: 100%;
+    margin:0 auto;
+
+    padding: 0px 100px;
 }
