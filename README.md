@@ -46,7 +46,7 @@ The main idea was to create a simple design where images are the centre of attra
 
 ## What I Learned
 
-While building Skylith, I got to practise structuring webpages, styling image galleries, working with CSS layouts, adjusting image sizes and spacing, and adding simple hover animations.
+While building Skylith, I got to practise aligning webpages, styling image galleries with CSS, adjusting image sizes and spacing, and adding simple hover and box-shadow animations.
 
 ## How to Run
 
