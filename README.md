@@ -1,7 +1,7 @@
 # SKYLITH
 
 Skylith is a photography gallery website built to show different subjects and perspectives through a collection of photographs.
-Collections such as Wildlife Essence, Urban Frames and Golden Hours are featured. Each collection shows a different side of the world. Designed in a clean, minimalistic and in a minimalistic way.
+Collections such as Wild Essence, Urban Frames and Golden Hours are featured. Each collection shows a different side of the world. Designed in a clean, minimalistic and in a minimalistic way.
 
 The main idea was to create a simple design where images are the centre of attraction without unnecessary design elements.
 
